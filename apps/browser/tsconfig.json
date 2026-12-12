@@ -1,0 +1,10 @@
+{
+    "extends": "@pentible/tsconfig",
+    "compilerOptions": {
+        "jsx": "react-jsx",
+        "target": "ESNext",
+        "moduleResolution": "Bundler",
+        "noEmit": true
+    },
+    "exclude": ["node_modules", ".output"]
+}

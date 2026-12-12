@@ -9,7 +9,9 @@ dist/
 /.vscode/settings.json
 /target/
 /.husky/_/
-.swc/
+/apps/web/.swc/
+/apps/browser/.wxt/
+/apps/browser/.output/
 .well-known/
 db_dump_local.sql
 db_dump_local.sql.gz

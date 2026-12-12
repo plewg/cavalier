@@ -32,6 +32,24 @@ const config = defineConfig([
             "jsx-a11y/no-noninteractive-element-interactions": "off",
         },
     },
+    {
+        files: ["apps/browser/**"],
+        extends: [
+            pentibleNode,
+            pentibleWeb,
+            pentibleReact,
+            reactQuery.configs["flat/recommended"],
+        ],
+        rules: {},
+    },
+    // TODO: move out
+    {
+        // TODO: can probs make more specific
+        files: ["apps/browser/entrypoints/**/*.ts"],
+        rules: {
+            "import-x/no-default-export": "off",
+        },
+    },
     pentiblePrettier,
 ]);
 
